@@ -3,10 +3,10 @@ Date: 2026-07-28
 Tags: 
 Preview: true
 Logseq-summary: true
-Description: An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all.\n\nSee also blog post.
+Description: An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all. See also blog post.
 
 <p class="breadcrumbs"><a href="Thing.html">Thing</a> &gt; <a href="CreativeWork.html">CreativeWork</a> &gt; Article</p>
-<div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all.\n\nSee also <a class="external" target="_blank" rel="noopener" href="http://blog.schema.org/2014/09/schemaorg-support-for-bibliographic_2.html">blog post</a>.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/Article">https://schema.org/Article</a></li></ul></div>
+<div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all.<br><br>See also <a class="external" target="_blank" rel="noopener" href="http://blog.schema.org/2014/09/schemaorg-support-for-bibliographic_2.html">blog post</a>.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/Article">https://schema.org/Article</a></li></ul></div>
 <p class="class-count">14 entities</p>
 <table class="sortable class-entities">
 <thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>

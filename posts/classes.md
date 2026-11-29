@@ -1,5 +1,5 @@
 Title: Classes
-Date: 2026-11-22
+Date: 2026-11-29
 Tags: 
 Preview: true
 Logseq-summary: true
@@ -16,10 +16,10 @@ Logseq-summary: true
 <tr><td><a href="Person.html">Person</a></td><td>7</td></tr>
 <tr><td><a href="Festival.html">Festival</a></td><td>4</td></tr>
 <tr><td><a href="Organization.html">Organization</a></td><td>4</td></tr>
+<tr><td><a href="Egame.html">Egame</a></td><td>3</td></tr>
 <tr><td><a href="BlogPosting.html">BlogPosting</a></td><td>2</td></tr>
 <tr><td><a href="City.html">City</a></td><td>2</td></tr>
 <tr><td><a href="Country.html">Country</a></td><td>2</td></tr>
-<tr><td><a href="Egame.html">Egame</a></td><td>2</td></tr>
 <tr><td><a href="Movie.html">Movie</a></td><td>2</td></tr>
 <tr><td><a href="State.html">State</a></td><td>2</td></tr>
 <tr><td><a href="Blog.html">Blog</a></td><td>1</td></tr>
