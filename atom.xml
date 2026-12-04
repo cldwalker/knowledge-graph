@@ -4,11 +4,34 @@
   <subtitle>A link blog that uses an ontology</subtitle>
   <link href="https://tagaholic.me/schema/atom.xml" rel="self"/>
   <link href="https://tagaholic.me/schema/"/>
-  <updated>2026-11-30T00:27:04+00:00</updated>
+  <updated>2026-12-04T04:42:25+00:00</updated>
   <id>https://tagaholic.me/schema/</id>
   <author>
     <name>cldwalker</name>
   </author>
+  <entry>
+    <id>https://tagaholic.me/schema/ellerbe-creek-watershed-association.html</id>
+    <link href="https://tagaholic.me/schema/ellerbe-creek-watershed-association.html"/>
+    <title>Ellerbe Creek Watershed Association</title>
+    <updated>2026-11-30T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Stewards a lot of great preserves around <a href="durham.html">Durham</a></li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://www.ellerbecreek.org/">https://www.ellerbecreek.org/</a></li></ul></div></div>]]></content>
+  </entry>
+  <entry>
+    <id>https://tagaholic.me/schema/2026-11-30.html</id>
+    <link href="https://tagaholic.me/schema/2026-11-30.html"/>
+    <title>Nov 30th, 2026</title>
+    <updated>2026-11-30T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><ul>
+<li id="b-0"><a href="https://www.trianglenative.org/news/ellerbe-creek-watershed-association-and-triangle-native-american-society-complete-historic-land-back-transfer-returning-over-350-acres-to-indigenous-stewardship">Ellerbe Creek Watershed Association and Triangle Native American Society Complete Historic Land Back Transfer, Returning Over 350 Acres to Indigenous Stewardship</a><span class="block-tags"><a href="BlogPosting.html">#BlogPosting</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: <a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a> gives Glennstone Preserve, 384 acres to <a href="triangle-native-american-society.html">Triangle Native American Society</a>. Nice gift!</li></ul></li>
+</ul></div>]]></content>
+  </entry>
+  <entry>
+    <id>https://tagaholic.me/schema/triangle-native-american-society.html</id>
+    <link href="https://tagaholic.me/schema/triangle-native-american-society.html"/>
+    <title>Triangle Native American Society</title>
+    <updated>2026-11-30T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: `preserving and promoting the Native American heritage in Wake, Orange, Durham, Johnston, and Chatham counties`</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://www.trianglenative.org/">https://www.trianglenative.org/</a></li></ul></div></div>]]></content>
+  </entry>
   <entry>
     <id>https://tagaholic.me/schema/2026-11-23.html</id>
     <link href="https://tagaholic.me/schema/2026-11-23.html"/>
@@ -16,6 +39,24 @@
     <updated>2026-11-23T23:59:59+00:00</updated>
     <content type="html"><![CDATA[<div><ul>
 <li id="b-0"><a href="https://varun.ch/">Varun Biniwale</a><span class="block-tags"><a href="Egame.html">#Egame</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Someone&#39;s fun personal site doing &quot;crazy WebGL stuff&quot;. You can drive around on any page on bump into his writing</li><li><span class="property-name"><a href="https://tagaholic.me/schema/referrerURL.html">referrerURL</a></span>: <a class="external" target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50614803">https://news.ycombinator.com/item?id=50614803</a></li></ul></li>
+</ul></div>]]></content>
+  </entry>
+  <entry>
+    <id>https://tagaholic.me/schema/2026-11-05.html</id>
+    <link href="https://tagaholic.me/schema/2026-11-05.html"/>
+    <title>Nov 5th, 2026</title>
+    <updated>2026-11-05T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><ul>
+<li id="3f1f5309-4111-4276-b6d1-0c41f4fbe8a6"><a href="https://nclocal.org/">NCLocal</a><span class="block-tags"><a href="Newspaper.html">#Newspaper</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Provides <a href="north-carolina.html">NC</a> news. Had decent live 2026 NC <a href="politics.html">politics</a> coverage</li></ul></li>
+</ul></div>]]></content>
+  </entry>
+  <entry>
+    <id>https://tagaholic.me/schema/2026-11-01.html</id>
+    <link href="https://tagaholic.me/schema/2026-11-01.html"/>
+    <title>Nov 1st, 2026</title>
+    <updated>2026-11-01T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><ul>
+<li id="b-0"><a href="https://www.trianglepricebook.com/">Triangle Price Book — What do home services actually cost in the NC Triangle?</a><span class="block-tags"><a href="WebSite.html">#WebSite</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Crowdsourced prices for home services in the <a href="research-triangle.html">Triangle</a></li><li><span class="property-name"><a href="https://tagaholic.me/schema/referrerURL.html">referrerURL</a></span>: <a class="external" target="_blank" rel="noopener" href="https://old.reddit.com/r/bullcity/comments/1xjjf8r/i_built_a_site_where_triangle_homeowners/">https://old.reddit.com/r/bullcity/comments/1xjjf8r/i_built_a_site_where_triangle_homeowners/</a></li></ul></li>
 </ul></div>]]></content>
   </entry>
   <entry>
@@ -52,6 +93,15 @@
     <updated>2026-10-22T23:59:59+00:00</updated>
     <content type="html"><![CDATA[<div><ul>
 <li id="b-0"><a href="https://www.sway.co/">Sway: Vote Together</a><span class="block-tags"><a href="WebSite.html">#WebSite</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Interesting way to socialize voting e.g. <a class="external" target="_blank" rel="noopener" href="https://www.sway.co/bullcityanna">https://www.sway.co/bullcityanna</a></li></ul></li>
+</ul></div>]]></content>
+  </entry>
+  <entry>
+    <id>https://tagaholic.me/schema/2026-10-21.html</id>
+    <link href="https://tagaholic.me/schema/2026-10-21.html"/>
+    <title>Oct 21st, 2026</title>
+    <updated>2026-10-21T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><ul>
+<li id="b-0"><a href="https://ncpoliticscenter.substack.com/">Center for NC Politics | Substack</a><span class="block-tags"><a href="Blog.html">#Blog</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Covers <a href="north-carolina.html">NC</a> <a href="politics.html">politics</a> and was active for 2026 election</li></ul></li>
 </ul></div>]]></content>
   </entry>
   <entry>
@@ -403,7 +453,7 @@
     <updated>2026-07-31T23:59:59+00:00</updated>
     <content type="html"><![CDATA[<div><ul>
 <li id="b-0"><a href="https://www.festival76nc.org/">NC Bicentennial FolkLife Festival</a><span class="block-tags"><a href="Festival.html">#Festival</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Describes its fascinating history with a lot of great visuals. This festival had ~100k! people, opened <a href="west-point-on-the-eno.html">West Point on the Eno</a> and was a precursor to <a href="eno-fest.html">Eno Fest</a>. Also has good facts on how important <a href="margaret-nygard.html">Margaret Nygard</a> was to the <a href="eno-river.html">Eno River</a></li></ul></li>
-<li id="b-2"><a href="https://john.fun/">John.fun</a><span class="block-tags"><a href="WebSite.html">#WebSite</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Fun little games, interactive articles and tools. Reminds me of neal.fun but not as many kid-friendly ones</li></ul></li>
+<li id="b-2"><a href="https://john.fun/">John.fun</a><span class="block-tags"><a href="Egame.html">#Egame</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Fun little games, interactive articles and tools. Reminds me of neal.fun but not as many kid-friendly ones</li></ul></li>
 </ul></div>]]></content>
   </entry>
   <entry>

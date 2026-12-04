@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Newspaper</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link type="application/atom+xml" rel="alternate" href="atom.xml" title="Newspaper">
+    <link rel="stylesheet" href="style.css">
+    
+
+
+
+    <!-- Social sharing (Facebook, Twitter, LinkedIn, etc.) -->
+    <meta name="title" content="Newspaper">
+    <meta property="og:title" content="Newspaper">
+    <meta property="og:type" content="website">
+
+    <meta name="description" content="A publication containing information about varied topics that are pertinent to general information, a geographic area, or a specific subject matter (i.e. business, culture, education). Often published daily.">
+    <meta property="og:description" content="A publication containing information about varied topics that are pertinent to general information, a geographic area, or a specific subject matter (i.e. business, culture, education). Often published daily.">
+
+
+    <meta property="og:url" content="https://tagaholic.me/schema/Newspaper.html">
+
+
+    <meta name="twitter:card" content="summary">
+
+  </head>
+  <body>
+
+    <div class="site-header">
+      <div class="wrapper">
+        <div class="site-nav">
+          <a class="page-link" href="archive.html">Archive</a>
+          <a class="page-link" href="classes.html">Classes</a>
+          
+	  <a class="page-link" href="atom.xml">
+            Feed
+          </a>
+	  
+	  <a class="page-link" href="https://bsky.app/profile/cldwalker.bsky.social">
+            Bluesky
+          </a>
+	  
+	  
+	  <a class="page-link" href="https://tagaholic.me">About</a>
+	  
+        </div>
+        <div>
+          <h1 class="site-title">
+            <a class="page-link" href="index.html">cldwalker&#39;s Knowledge Graph</a>
+          </h1>
+	  <p>A link blog that uses an ontology</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrapper">
+      <h1>
+  
+  Newspaper
+  
+  
+</h1>
+<div><p class="breadcrumbs"><a href="Thing.html">Thing</a> &gt; <a href="CreativeWork.html">CreativeWork</a> &gt; <a href="CreativeWorkSeries.html">CreativeWorkSeries</a> &gt; <a href="Periodical.html">Periodical</a> &gt; Newspaper</p>
+<div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: A publication containing information about varied topics that are pertinent to general information, a geographic area, or a specific subject matter (i.e. business, culture, education). Often published daily.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/Newspaper">https://schema.org/Newspaper</a></li></ul></div>
+<p class="class-count">1 entity</p>
+<table class="sortable class-entities">
+<thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
+<tbody>
+<tr><td><a href="2026-11-05.html#3f1f5309-4111-4276-b6d1-0c41f4fbe8a6">NCLocal</a></td><td>Block</td><td><a href="2026-11-05.html">2026-11-05</a></td></tr>
+</tbody>
+</table></div>
+
+
+
+
+
+    </div>
+    <script>
+      // Sorts a table.sortable by the column whose header is clicked, toggling its order
+      document.querySelectorAll("table.sortable th").forEach((th, i) => {
+        th.addEventListener("click", () => {
+          const asc = th.dataset.order !== "asc";
+          th.parentElement.querySelectorAll("th").forEach(h => delete h.dataset.order);
+          th.dataset.order = asc ? "asc" : "desc";
+          const tbody = th.closest("table").tBodies[0];
+          const text = row => row.cells[i].textContent.trim();
+          [...tbody.rows]
+            .sort((a, b) => (asc ? 1 : -1) * text(a).localeCompare(text(b), undefined, {numeric: true}))
+            .forEach(row => tbody.appendChild(row));
+        });
+      });
+    </script>
+  </body>
+</html>
