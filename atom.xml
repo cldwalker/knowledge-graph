@@ -4,7 +4,7 @@
   <subtitle>A link blog that uses an ontology</subtitle>
   <link href="https://tagaholic.me/schema/atom.xml" rel="self"/>
   <link href="https://tagaholic.me/schema/"/>
-  <updated>2026-12-04T04:42:25+00:00</updated>
+  <updated>2026-12-05T06:51:30+00:00</updated>
   <id>https://tagaholic.me/schema/</id>
   <author>
     <name>cldwalker</name>
@@ -134,6 +134,15 @@
     <title>Virginia</title>
     <updated>2026-10-15T23:59:59+00:00</updated>
     <content type="html"><![CDATA[<div><div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Virginia">https://en.wikipedia.org/wiki/Virginia</a></li></ul></div></div>]]></content>
+  </entry>
+  <entry>
+    <id>https://tagaholic.me/schema/2026-09-28.html</id>
+    <link href="https://tagaholic.me/schema/2026-09-28.html"/>
+    <title>Sep 28th, 2026</title>
+    <updated>2026-09-28T23:59:59+00:00</updated>
+    <content type="html"><![CDATA[<div><ul>
+<li id="b-0"><a href="https://boardinghousearts.org/">Boardinghouse Arts</a><span class="block-tags"><a href="ArtGallery.html">#ArtGallery</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: An BIPOC, queer friendly artspace. More than just a gallery as it also hosts events and encourages collaboration among artists. Looked busy on opening night!</li></ul></li>
+</ul></div>]]></content>
   </entry>
   <entry>
     <id>https://tagaholic.me/schema/2026-09-19.html</id>
@@ -469,13 +478,6 @@
     <title>West Point on the Eno</title>
     <updated>2026-07-31T23:59:59+00:00</updated>
     <content type="html"><![CDATA[<div><div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/West_Point_on_the_Eno">https://en.wikipedia.org/wiki/West_Point_on_the_Eno</a></li></ul></div></div>]]></content>
-  </entry>
-  <entry>
-    <id>https://tagaholic.me/schema/durham-coworking.html</id>
-    <link href="https://tagaholic.me/schema/durham-coworking.html"/>
-    <title>Durham Coworking</title>
-    <updated>2026-07-30T23:59:59+00:00</updated>
-    <content type="html"><![CDATA[<div></div>]]></content>
   </entry>
   <entry>
     <id>https://tagaholic.me/schema/gabriel-eng-goetz.html</id>
