@@ -11,6 +11,6 @@ Description: A file containing slides or used for a presentation.
 <table class="sortable class-entities">
 <thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr><td><a href="2026-05-18.html#b-1">AI eats the world - 2026 Spring</a></td><td>Block</td><td><a href="2026-05-18.html">2026-05-18</a></td></tr>
+<tr><td><a href="2026-05-18.html#b-0">AI eats the world - 2026 Spring</a></td><td>Block</td><td><a href="2026-05-18.html">2026-05-18</a></td></tr>
 </tbody>
 </table>

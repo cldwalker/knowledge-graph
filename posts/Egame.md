@@ -11,7 +11,7 @@ Logseq-summary: true
 <thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
 <tr><td><a href="2026-11-23.html#b-0">Varun Biniwale</a></td><td>Block</td><td><a href="2026-11-23.html">2026-11-23</a></td></tr>
-<tr><td><a href="2026-07-31.html#b-2">John.fun</a></td><td>Block</td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
+<tr><td><a href="2026-07-31.html#b-1">John.fun</a></td><td>Block</td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
 <tr><td><a href="2026-05-28.html#b-2">Hallucinate – Massively Multiplayer Online Rave</a></td><td>Block</td><td><a href="2026-05-28.html">2026-05-28</a></td></tr>
 <tr><td><a href="2026-05-12.html#b-0">Epic Furious politics</a></td><td>Block</td><td><a href="2026-05-12.html">2026-05-12</a></td></tr>
 </tbody>

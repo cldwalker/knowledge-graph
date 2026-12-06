@@ -7,11 +7,12 @@ Description: An article, such as a news article or piece of investigative report
 
 <p class="breadcrumbs"><a href="Thing.html">Thing</a> &gt; <a href="CreativeWork.html">CreativeWork</a> &gt; Article</p>
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all.<br><br>See also <a class="external" target="_blank" rel="noopener" href="http://blog.schema.org/2014/09/schemaorg-support-for-bibliographic_2.html">blog post</a>.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/Article">https://schema.org/Article</a></li></ul></div>
-<p class="class-count">14 entities</p>
+<p class="class-count">15 entities</p>
 <table class="sortable class-entities">
 <thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
 <tr><td><a href="2026-10-28.html#b-0">Despite Development, Durham’s Tree Canopy Continues to Grow</a></td><td>Block</td><td><a href="2026-10-28.html">2026-10-28</a></td></tr>
+<tr><td><a href="2026-10-02.html#b-0">Opening private schools in NC, Arkansas and West Virginia</a></td><td>Block</td><td><a href="2026-10-02.html">2026-10-02</a></td></tr>
 <tr><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td>Block</td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
 <tr><td><a href="2026-09-15.html#b-0">‘brain-eating’ amoeba infection kills teen in Durham</a></td><td>Block</td><td><a href="2026-09-15.html">2026-09-15</a></td></tr>
 <tr><td><a href="2026-08-31.html#b-0">Where Dolly Parton Found a ‘Little Spot of Heaven’ in Durham</a></td><td>Block</td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
