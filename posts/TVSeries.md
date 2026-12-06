@@ -9,8 +9,8 @@ Description: CreativeWorkSeries dedicated to TV broadcast and associated online 
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: CreativeWorkSeries dedicated to TV broadcast and associated online delivery.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/TVSeries">https://schema.org/TVSeries</a></li></ul></div>
 <p class="class-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr><td><a href="the-staircase.html">The Staircase</a></td><td>Page</td><td>2026-09-14</td></tr>
+<tr data-type="Page" data-refs="[&quot;Durham&quot;]"><td><a href="the-staircase.html">The Staircase</a></td><td><a href="durham.html">Durham</a></td><td>2026-09-14</td></tr>
 </tbody>
 </table>

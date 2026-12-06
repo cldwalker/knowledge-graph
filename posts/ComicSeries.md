@@ -9,8 +9,8 @@ Description: A sequential publication of comic stories under a unifying title, f
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: A sequential publication of comic stories under a<br>    	unifying title, for example &quot;The Amazing Spider-Man&quot; or &quot;Groo the<br>    	Wanderer&quot;.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/ComicSeries">https://schema.org/ComicSeries</a></li></ul></div>
 <p class="class-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr><td><a href="2026-08-18.html#b-0">Socratic Religion - Existential Comics</a></td><td>Block</td><td><a href="2026-08-18.html">2026-08-18</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-08-18.html#b-0">Socratic Religion - Existential Comics</a></td><td></td><td><a href="2026-08-18.html">2026-08-18</a></td></tr>
 </tbody>
 </table>

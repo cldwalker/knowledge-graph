@@ -9,8 +9,8 @@ Description: Concept which primarily applies to human(s)
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Concept which primarily applies to human(s)</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://tagaholic.me/schema/HumanConcept.html">https://tagaholic.me/schema/HumanConcept.html</a></li></ul></div>
 <p class="class-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>Type</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr><td><a href="politics.html">politics</a></td><td>Page</td><td>2026-05-12</td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="politics.html">politics</a></td><td></td><td>2026-05-12</td></tr>
 </tbody>
 </table>

@@ -138,6 +138,11 @@ table.sortable td:last-child {
   white-space: nowrap;
 }
 
+/* Leaves room for the References column */
+table.class-entities th:first-child {
+  width: 55%;
+}
+
 .breadcrumbs {
   font-size: 0.9em;
   margin-bottom: 0.75em;

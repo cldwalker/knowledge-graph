@@ -1,5 +1,5 @@
 Title: Classes
-Date: 2026-12-05
+Date: 2026-12-06
 Tags: 
 Preview: true
 Logseq-summary: true
