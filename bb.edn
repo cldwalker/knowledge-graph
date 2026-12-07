@@ -13,6 +13,9 @@
                      :blog-author "cldwalker"
                      :about-link "https://tagaholic.me"
                      :num-index-posts 10
+                     ;; Templates live with logseq-publish-graph in bb-clis.
+                     ;; Without them quickblog writes its defaults to templates/
+                     :templates-dir "../bb-clis/resources/logseq-publish-graph"
                      ;; Optional. Links to https://bsky.app/profile/HANDLE.bsky.social
                      :bluesky-handle "cldwalker"})
           ;; Labels an archive post link with its post's Entities header, which
