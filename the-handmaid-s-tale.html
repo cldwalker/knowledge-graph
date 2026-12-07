@@ -6,23 +6,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link type="application/atom+xml" rel="alternate" href="atom.xml" title="The HandMaid&#39;s Tale">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/components/prism-clojure.min.js"></script>
     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/themes/prism.min.css">
 
 
 
     <!-- Social sharing (Facebook, Twitter, LinkedIn, etc.) -->
     <meta name="title" content="The HandMaid&#39;s Tale">
+    <meta name="twitter:title" content="The HandMaid&#39;s Tale">
     <meta property="og:title" content="The HandMaid&#39;s Tale">
     <meta property="og:type" content="website">
 
     <meta name="description" content="Primarily shot in Durham at John Adams Buchanan House">
+    <meta name="twitter:description" content="Primarily shot in Durham at John Adams Buchanan House">
     <meta property="og:description" content="Primarily shot in Durham at John Adams Buchanan House">
 
 
+    <meta name="twitter:url" content="https://tagaholic.me/schema/the-handmaid-s-tale.html">
     <meta property="og:url" content="https://tagaholic.me/schema/the-handmaid-s-tale.html">
 
 
     <meta name="twitter:card" content="summary">
+
+
 
   </head>
   <body>
@@ -31,14 +39,10 @@
       <div class="wrapper">
         <div class="site-nav">
           <a class="page-link" href="archive.html">Archive</a>
-          <a class="page-link" href="classes.html">Classes</a>
+          <a class="page-link" href="tags/index.html">Tags</a>
           
 	  <a class="page-link" href="atom.xml">
             Feed
-          </a>
-	  
-	  <a class="page-link" href="https://bsky.app/profile/cldwalker.bsky.social">
-            Bluesky
           </a>
 	  
 	  
@@ -55,10 +59,11 @@
     </div>
 
     <div class="wrapper">
+
       <h1>
   
-  <a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a>
-  <span class="block-tags"><a href="Movie.html">#Movie</a></span>
+  The HandMaid&#39;s Tale
+  
 </h1>
 <div><div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Primarily shot in <a href="durham.html">Durham</a> at <a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://www.imdb.com/title/tt0099731/">https://www.imdb.com/title/tt0099731/</a></li></ul></div>
 <h2>Linked References</h2>
@@ -69,7 +74,6 @@
 <tr data-type="Block" data-refs="[&quot;American Tobacco Campus&quot;]"><td><a href="2026-08-16.html#6a8211af-39b8-4ff0-8e71-7ddc74cc5208">A Forgotten The Handmaid’s Tale Movie Filmed in Durham Is the Missing Link Between Classic Novel and Hulu Hit</a></td><td><a href="Article.html">Article</a></td><td><a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-08-16.html">2026-08-16</a></td></tr>
 </tbody>
 </table></div>
-
 
 <p><i>Published: 2026-09-14</i></p>
 
@@ -85,21 +89,12 @@
 </p>
 
 
+
+      
+      <div style="margin-bottom: 20px; float: right;">
+        <a class="page-link" href="archive.html">Archive</a>
+      </div>
+      
     </div>
-    <script>
-      // Sorts a table.sortable by the column whose header is clicked, toggling its order
-      document.querySelectorAll("table.sortable th").forEach((th, i) => {
-        th.addEventListener("click", () => {
-          const asc = th.dataset.order !== "asc";
-          th.parentElement.querySelectorAll("th").forEach(h => delete h.dataset.order);
-          th.dataset.order = asc ? "asc" : "desc";
-          const tbody = th.closest("table").tBodies[0];
-          const text = row => row.cells[i].textContent.trim();
-          [...tbody.rows]
-            .sort((a, b) => (asc ? 1 : -1) * text(a).localeCompare(text(b), undefined, {numeric: true}))
-            .forEach(row => tbody.appendChild(row));
-        });
-      });
-    </script>
   </body>
 </html>
