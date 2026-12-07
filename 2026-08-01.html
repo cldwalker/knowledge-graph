@@ -6,27 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link type="application/atom+xml" rel="alternate" href="atom.xml" title="Aug 1st, 2026">
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/prism.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/components/prism-clojure.min.js"></script>
     
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/themes/prism.min.css">
 
 
 
     <!-- Social sharing (Facebook, Twitter, LinkedIn, etc.) -->
     <meta name="title" content="Aug 1st, 2026">
-    <meta name="twitter:title" content="Aug 1st, 2026">
     <meta property="og:title" content="Aug 1st, 2026">
     <meta property="og:type" content="website">
 
 
-    <meta name="twitter:url" content="https://tagaholic.me/schema/2026-08-01.html">
     <meta property="og:url" content="https://tagaholic.me/schema/2026-08-01.html">
 
 
     <meta name="twitter:card" content="summary">
-
-
 
   </head>
   <body>
@@ -35,10 +28,14 @@
       <div class="wrapper">
         <div class="site-nav">
           <a class="page-link" href="archive.html">Archive</a>
-          <a class="page-link" href="tags/index.html">Tags</a>
+          <a class="page-link" href="classes.html">Classes</a>
           
 	  <a class="page-link" href="atom.xml">
             Feed
+          </a>
+	  
+	  <a class="page-link" href="https://bsky.app/profile/cldwalker.bsky.social">
+            Bluesky
           </a>
 	  
 	  
@@ -55,10 +52,9 @@
     </div>
 
     <div class="wrapper">
-
       <h1>
   
-  Aug 1st, 2026
+  <a href="2026-08-01.html">Aug 1st, 2026</a>
   
 </h1>
 <div><ul class="blocks">
@@ -67,6 +63,7 @@
 <li id="6a6d72de-c7a6-48b0-b188-c386412a4312"><a class="block-bullet" href="#6a6d72de-c7a6-48b0-b188-c386412a4312" aria-label="Permalink"></a><a href="https://www.zoningatlas.org/atlas">National Zoning Atlas</a><span class="block-tags"><a href="WebSite.html">#WebSite</a></span></li>
 <li id="b-3"><a class="block-bullet" href="#b-3" aria-label="Permalink"></a><a href="https://indyweek.com/news/durham-budget-shortfall-property-tax/">How $4B Came Off Durham ’s Tax Rolls - and Blew a Hole in the City Budget</a><span class="block-tags"><a href="Article.html">#Article</a></span><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: Disappointing to hear commercial got treated much better than residential with last property tax hike. Wish author had shared more of how data was calculated</li><li><span class="property-name"><a href="https://tagaholic.me/schema/referrerURL.html">referrerURL</a></span>: <a class="external" target="_blank" rel="noopener" href="https://old.reddit.com/r/bullcity/comments/1u417km/fund_mismanagement_by_city_leaders/">https://old.reddit.com/r/bullcity/comments/1u417km/fund_mismanagement_by_city_leaders/</a></li></ul></li>
 </ul></div>
+
 
 <p><i>Published: 2026-08-01</i></p>
 
@@ -82,12 +79,21 @@
 </p>
 
 
-
-      
-      <div style="margin-bottom: 20px; float: right;">
-        <a class="page-link" href="archive.html">Archive</a>
-      </div>
-      
     </div>
+    <script>
+      // Sorts a table.sortable by the column whose header is clicked, toggling its order
+      document.querySelectorAll("table.sortable th").forEach((th, i) => {
+        th.addEventListener("click", () => {
+          const asc = th.dataset.order !== "asc";
+          th.parentElement.querySelectorAll("th").forEach(h => delete h.dataset.order);
+          th.dataset.order = asc ? "asc" : "desc";
+          const tbody = th.closest("table").tBodies[0];
+          const text = row => row.cells[i].textContent.trim();
+          [...tbody.rows]
+            .sort((a, b) => (asc ? 1 : -1) * text(a).localeCompare(text(b), undefined, {numeric: true}))
+            .forEach(row => tbody.appendChild(row));
+        });
+      });
+    </script>
   </body>
 </html>
