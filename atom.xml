@@ -4,7 +4,7 @@
   <subtitle>A link blog that uses an ontology</subtitle>
   <link href="https://tagaholic.me/schema/atom.xml" rel="self"/>
   <link href="https://tagaholic.me/schema/"/>
-  <updated>2026-12-07T00:38:07+00:00</updated>
+  <updated>2026-12-07T04:20:16+00:00</updated>
   <id>https://tagaholic.me/schema/</id>
   <author>
     <name>cldwalker</name>
@@ -18,9 +18,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Invisible Cities&quot;]"><td><a href="2026-10-08.html#b-0">Invisible Cities Atlas by Opus 5.5</a></td><td><a href="invisible-cities.html">Invisible Cities</a></td><td><a href="2026-10-08.html">2026-10-08</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-10-08.html#b-0">Invisible Cities Atlas by Opus 5.5</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-10-08.html">2026-10-08</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -33,9 +33,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;Ponysaurus&quot;]"><td><a href="2026-10-02.html#b-0">Opening private schools in NC, Arkansas and West Virginia</a></td><td><a href="north-carolina.html">NC</a>, <a href="ponysaurus.html">Ponysaurus</a></td><td><a href="2026-10-02.html">2026-10-02</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-10-02.html#b-0">Opening private schools in NC, Arkansas and West Virginia</a></td><td><a href="Article.html">Article</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-10-02.html">2026-10-02</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -48,9 +48,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Ellerbe Creek Watershed Association&quot;,&quot;Triangle Native American Society&quot;]"><td><a href="2026-11-30.html#b-0">Ellerbe Creek Watershed Association and Triangle Native American Society Complete Historic Land Back Transfer, Returning Over 350 Acres to Indigenous Stewardship</a></td><td><a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a>, <a href="triangle-native-american-society.html">Triangle Native American Society</a></td><td><a href="2026-11-30.html">2026-11-30</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Triangle Native American Society&quot;]"><td><a href="2026-11-30.html#b-0">Ellerbe Creek Watershed Association and Triangle Native American Society Complete Historic Land Back Transfer, Returning Over 350 Acres to Indigenous Stewardship</a></td><td><a href="BlogPosting.html">BlogPosting</a></td><td><a href="triangle-native-american-society.html">Triangle Native American Society</a></td><td><a href="2026-11-30.html">2026-11-30</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -72,9 +72,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Ellerbe Creek Watershed Association&quot;,&quot;Triangle Native American Society&quot;]"><td><a href="2026-11-30.html#b-0">Ellerbe Creek Watershed Association and Triangle Native American Society Complete Historic Land Back Transfer, Returning Over 350 Acres to Indigenous Stewardship</a></td><td><a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a>, <a href="triangle-native-american-society.html">Triangle Native American Society</a></td><td><a href="2026-11-30.html">2026-11-30</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Ellerbe Creek Watershed Association&quot;]"><td><a href="2026-11-30.html#b-0">Ellerbe Creek Watershed Association and Triangle Native American Society Complete Historic Land Back Transfer, Returning Over 350 Acres to Indigenous Stewardship</a></td><td><a href="BlogPosting.html">BlogPosting</a></td><td><a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a></td><td><a href="2026-11-30.html">2026-11-30</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -159,9 +159,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Hillsborough&quot;,&quot;Brasil&quot;]"><td><a href="2026-10-15.html#b-1">FlushFest Festival</a></td><td><a href="hillsborough.html">Hillsborough</a>, <a href="brasil.html">Brasil</a></td><td><a href="2026-10-15.html">2026-10-15</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Hillsborough&quot;]"><td><a href="2026-10-15.html#b-1">FlushFest Festival</a></td><td><a href="Festival.html">Festival</a></td><td><a href="hillsborough.html">Hillsborough</a></td><td><a href="2026-10-15.html">2026-10-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -174,9 +174,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Hillsborough&quot;,&quot;Brasil&quot;]"><td><a href="2026-10-15.html#b-1">FlushFest Festival</a></td><td><a href="hillsborough.html">Hillsborough</a>, <a href="brasil.html">Brasil</a></td><td><a href="2026-10-15.html">2026-10-15</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Brasil&quot;]"><td><a href="2026-10-15.html#b-1">FlushFest Festival</a></td><td><a href="Festival.html">Festival</a></td><td><a href="brasil.html">Brasil</a></td><td><a href="2026-10-15.html">2026-10-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -199,9 +199,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Virginia&quot;]"><td><a href="2026-10-15.html#b-0">Ignite! Burn</a></td><td><a href="virginia.html">Virginia</a></td><td><a href="2026-10-15.html">2026-10-15</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-10-15.html#b-0">Ignite! Burn</a></td><td><a href="Festival.html">Festival</a></td><td></td><td><a href="2026-10-15.html">2026-10-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -253,9 +253,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Durham Pride Parade&quot;,&quot;NC&quot;]"><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td><a href="durham-pride-parade.html">Durham Pride Parade</a>, <a href="north-carolina.html">NC</a></td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -286,9 +286,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Everything &amp; the Universe&quot;,&quot;Durham&quot;,&quot;The Durham Hotel&quot;]"><td><a href="2026-08-15.html#6a80e51a-7b1a-41d9-9633-8d4b28b25a81">Filmed in Durham, a New Movie About Cosmic Coincidences Has Flown Under the Radar</a></td><td><a href="everything-the-universe.html">Everything &amp; the Universe</a>, <a href="durham.html">Durham</a>, <a href="the-durham-hotel.html">The Durham Hotel</a></td><td><a href="2026-08-15.html">2026-08-15</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;The Durham Hotel&quot;]"><td><a href="2026-08-15.html#6a80e51a-7b1a-41d9-9633-8d4b28b25a81">Filmed in Durham, a New Movie About Cosmic Coincidences Has Flown Under the Radar</a></td><td><a href="Article.html">Article</a></td><td><a href="durham.html">Durham</a>, <a href="the-durham-hotel.html">The Durham Hotel</a></td><td><a href="2026-08-15.html">2026-08-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -301,9 +301,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;,&quot;John Adams Buchanan House&quot;]"><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a></td><td><a href="durham.html">Durham</a>, <a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></td><td>2026-09-14</td></tr>
+<tr data-type="Page" data-refs="[&quot;Durham&quot;]"><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a></td><td><a href="Movie.html">Movie</a></td><td><a href="durham.html">Durham</a></td><td>2026-09-14</td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -316,9 +316,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Everything &amp; the Universe&quot;,&quot;Durham&quot;,&quot;The Durham Hotel&quot;]"><td><a href="2026-08-15.html#6a80e51a-7b1a-41d9-9633-8d4b28b25a81">Filmed in Durham, a New Movie About Cosmic Coincidences Has Flown Under the Radar</a></td><td><a href="everything-the-universe.html">Everything &amp; the Universe</a>, <a href="durham.html">Durham</a>, <a href="the-durham-hotel.html">The Durham Hotel</a></td><td><a href="2026-08-15.html">2026-08-15</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Everything &amp; the Universe&quot;,&quot;Durham&quot;]"><td><a href="2026-08-15.html#6a80e51a-7b1a-41d9-9633-8d4b28b25a81">Filmed in Durham, a New Movie About Cosmic Coincidences Has Flown Under the Radar</a></td><td><a href="Article.html">Article</a></td><td><a href="everything-the-universe.html">Everything &amp; the Universe</a>, <a href="durham.html">Durham</a></td><td><a href="2026-08-15.html">2026-08-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -331,9 +331,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;The HandMaid&#39;s Tale&quot;,&quot;American Tobacco Campus&quot;]"><td><a href="2026-08-16.html#6a8211af-39b8-4ff0-8e71-7ddc74cc5208">A Forgotten The Handmaid’s Tale Movie Filmed in Durham Is the Missing Link Between Classic Novel and Hulu Hit</a></td><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a>, <a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-08-16.html">2026-08-16</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;American Tobacco Campus&quot;]"><td><a href="2026-08-16.html#6a8211af-39b8-4ff0-8e71-7ddc74cc5208">A Forgotten The Handmaid’s Tale Movie Filmed in Durham Is the Missing Link Between Classic Novel and Hulu Hit</a></td><td><a href="Article.html">Article</a></td><td><a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-08-16.html">2026-08-16</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -346,9 +346,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;The Staircase&quot;]"><td><a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></td><td><a href="the-staircase.html">The Staircase</a></td><td>2026-09-14</td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></td><td><a href="House.html">House</a></td><td></td><td>2026-09-14</td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -370,9 +370,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Kelsey Graywill&quot;,&quot;Hyperlocal&quot;,&quot;Durham Food Hall&quot;]"><td><a href="2026-08-31.html#b-1">Hyperlocal Zines Celebrate Community While Building It, Too</a></td><td><a href="kelsey-graywill.html">Kelsey Graywill</a>, <a href="hyperlocal.html">Hyperlocal</a>, <a href="durham-food-hall.html">Durham Food Hall</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Kelsey Graywill&quot;,&quot;Hyperlocal&quot;]"><td><a href="2026-08-31.html#b-1">Hyperlocal Zines Celebrate Community While Building It, Too</a></td><td><a href="Article.html">Article</a></td><td><a href="kelsey-graywill.html">Kelsey Graywill</a>, <a href="hyperlocal.html">Hyperlocal</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -385,9 +385,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Kelsey Graywill&quot;,&quot;Hyperlocal&quot;,&quot;Durham Food Hall&quot;]"><td><a href="2026-08-31.html#b-1">Hyperlocal Zines Celebrate Community While Building It, Too</a></td><td><a href="kelsey-graywill.html">Kelsey Graywill</a>, <a href="hyperlocal.html">Hyperlocal</a>, <a href="durham-food-hall.html">Durham Food Hall</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Kelsey Graywill&quot;,&quot;Durham Food Hall&quot;]"><td><a href="2026-08-31.html#b-1">Hyperlocal Zines Celebrate Community While Building It, Too</a></td><td><a href="Article.html">Article</a></td><td><a href="kelsey-graywill.html">Kelsey Graywill</a>, <a href="durham-food-hall.html">Durham Food Hall</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -400,9 +400,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Kelsey Graywill&quot;,&quot;Hyperlocal&quot;,&quot;Durham Food Hall&quot;]"><td><a href="2026-08-31.html#b-1">Hyperlocal Zines Celebrate Community While Building It, Too</a></td><td><a href="kelsey-graywill.html">Kelsey Graywill</a>, <a href="hyperlocal.html">Hyperlocal</a>, <a href="durham-food-hall.html">Durham Food Hall</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Hyperlocal&quot;,&quot;Durham Food Hall&quot;]"><td><a href="2026-08-31.html#b-1">Hyperlocal Zines Celebrate Community While Building It, Too</a></td><td><a href="Article.html">Article</a></td><td><a href="hyperlocal.html">Hyperlocal</a>, <a href="durham-food-hall.html">Durham Food Hall</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -424,9 +424,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;,&quot;Atomic Clock Brewing&quot;]"><td><a href="sugar-hill-records.html">Sugar Hill Records</a></td><td><a href="durham.html">Durham</a>, <a href="atomic-clock-brewing.html">Atomic Clock Brewing</a></td><td>2026-09-09</td></tr>
+<tr data-type="Page" data-refs="[&quot;Durham&quot;]"><td><a href="sugar-hill-records.html">Sugar Hill Records</a></td><td><a href="Store.html">Store</a></td><td><a href="durham.html">Durham</a></td><td>2026-09-09</td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -439,9 +439,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Sugar Hill Records&quot;,&quot;Dolly Parton&quot;]"><td><a href="2026-08-31.html#b-0">Where Dolly Parton Found a ‘Little Spot of Heaven’ in Durham</a></td><td><a href="sugar-hill-records.html">Sugar Hill Records</a>, <a href="dolly-parton.html">Dolly Parton</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Sugar Hill Records&quot;]"><td><a href="2026-08-31.html#b-0">Where Dolly Parton Found a ‘Little Spot of Heaven’ in Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="sugar-hill-records.html">Sugar Hill Records</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -454,9 +454,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Sugar Hill Records&quot;,&quot;Dolly Parton&quot;]"><td><a href="2026-08-31.html#b-0">Where Dolly Parton Found a ‘Little Spot of Heaven’ in Durham</a></td><td><a href="sugar-hill-records.html">Sugar Hill Records</a>, <a href="dolly-parton.html">Dolly Parton</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Dolly Parton&quot;]"><td><a href="2026-08-31.html#b-0">Where Dolly Parton Found a ‘Little Spot of Heaven’ in Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="dolly-parton.html">Dolly Parton</a></td><td><a href="2026-08-31.html">2026-08-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -469,10 +469,10 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">2 entities</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Triangle&quot;]"><td><a href="2026-11-01.html#b-0">Triangle Price Book — What do home services actually cost in the NC Triangle?</a></td><td><a href="research-triangle.html">Triangle</a></td><td><a href="2026-11-01.html">2026-11-01</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Triangle&quot;]"><td><a href="2026-09-02.html#b-0">Live music across the triangle on one calendar</a></td><td><a href="research-triangle.html">Triangle</a></td><td><a href="2026-09-02.html">2026-09-02</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-11-01.html#b-0">Triangle Price Book — What do home services actually cost in the NC Triangle?</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-11-01.html">2026-11-01</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-09-02.html#b-0">Live music across the triangle on one calendar</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-09-02.html">2026-09-02</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -559,9 +559,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;Museum of Durham History&quot;]"><td><a href="2026-05-15.html#b-1">Exhibit Opening – To Love and Live Free: The 1986 Mayoral Recall Fight and the Origins of Durham Pride</a></td><td><a href="durham.html">Durham</a>, <a href="museum-of-durham-history.html">Museum of Durham History</a></td><td><a href="2026-05-15.html">2026-05-15</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-05-15.html#b-1">Exhibit Opening – To Love and Live Free: The 1986 Mayoral Recall Fight and the Origins of Durham Pride</a></td><td><a href="WebPage.html">WebPage</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-05-15.html">2026-05-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -583,9 +583,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Christina Koch&quot;,&quot;North Carolina&quot;,&quot;N.C. School of Science and Mathematics&quot;]"><td><a href="2026-08-08.html#b-0">Before She Took Historic Moon Photos, Christina Koch Honed Her Skills in N.C.</a></td><td><a href="christina-koch.html">Christina Koch</a>, <a href="north-carolina.html">North Carolina</a>, <a href="n-c-school-of-science-and-mathematics.html">N.C. School of Science and Mathematics</a></td><td><a href="2026-08-08.html">2026-08-08</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;North Carolina&quot;,&quot;N.C. School of Science and Mathematics&quot;]"><td><a href="2026-08-08.html#b-0">Before She Took Historic Moon Photos, Christina Koch Honed Her Skills in N.C.</a></td><td><a href="Article.html">Article</a></td><td><a href="north-carolina.html">North Carolina</a>, <a href="n-c-school-of-science-and-mathematics.html">N.C. School of Science and Mathematics</a></td><td><a href="2026-08-08.html">2026-08-08</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -598,9 +598,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Christina Koch&quot;,&quot;North Carolina&quot;,&quot;N.C. School of Science and Mathematics&quot;]"><td><a href="2026-08-08.html#b-0">Before She Took Historic Moon Photos, Christina Koch Honed Her Skills in N.C.</a></td><td><a href="christina-koch.html">Christina Koch</a>, <a href="north-carolina.html">North Carolina</a>, <a href="n-c-school-of-science-and-mathematics.html">N.C. School of Science and Mathematics</a></td><td><a href="2026-08-08.html">2026-08-08</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Christina Koch&quot;,&quot;North Carolina&quot;]"><td><a href="2026-08-08.html#b-0">Before She Took Historic Moon Photos, Christina Koch Honed Her Skills in N.C.</a></td><td><a href="Article.html">Article</a></td><td><a href="christina-koch.html">Christina Koch</a>, <a href="north-carolina.html">North Carolina</a></td><td><a href="2026-08-08.html">2026-08-08</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -620,9 +620,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;North Carolina&quot;,&quot;GEO Group&quot;]"><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="north-carolina.html">North Carolina</a>, <a href="geo-group.html">GEO Group</a></td><td>2026-08-02</td></tr>
+<tr data-type="Page" data-refs="[&quot;North Carolina&quot;]"><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="Prison.html">Prison</a></td><td><a href="north-carolina.html">North Carolina</a></td><td>2026-08-02</td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -635,9 +635,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Project Hail Mary&quot;]"><td><a href="2026-05-21.html#6a0f6b94-6480-48f9-9b6f-028608438174">Hail Mary - Star Map</a></td><td><a href="project-hail-mary.html">Project Hail Mary</a></td><td><a href="2026-05-21.html">2026-05-21</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-05-21.html#6a0f6b94-6480-48f9-9b6f-028608438174">Hail Mary - Star Map</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-05-21.html">2026-05-21</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -650,9 +650,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Rivers Correctional Institute&quot;]"><td><a href="2026-06-02.html#6a1f0e0b-d24f-49c8-ba98-8748c2412554">From rural towns to urban centers, proposed ICE detention facilities face local opposition</a></td><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="2026-06-02.html">2026-06-02</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-06-02.html#6a1f0e0b-d24f-49c8-ba98-8748c2412554">From rural towns to urban centers, proposed ICE detention facilities face local opposition</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-06-02.html">2026-06-02</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -665,9 +665,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;United States&quot;]"><td><a href="geo-group.html">GEO Group</a></td><td><a href="united-states.html">United States</a></td><td>2026-08-02</td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="geo-group.html">GEO Group</a></td><td><a href="Organization.html">Organization</a></td><td></td><td>2026-08-02</td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -680,10 +680,10 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">2 entities</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;The HandMaid&#39;s Tale&quot;,&quot;American Tobacco Campus&quot;]"><td><a href="2026-08-16.html#6a8211af-39b8-4ff0-8e71-7ddc74cc5208">A Forgotten The Handmaid’s Tale Movie Filmed in Durham Is the Missing Link Between Classic Novel and Hulu Hit</a></td><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a>, <a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-08-16.html">2026-08-16</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;American Tobacco Campus&quot;]"><td><a href="2026-06-10.html#b-1">Zodiac Drain: Historic brick tunnels beneath Downtown Durham</a></td><td><a href="durham.html">Durham</a>, <a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-06-10.html">2026-06-10</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;The HandMaid&#39;s Tale&quot;]"><td><a href="2026-08-16.html#6a8211af-39b8-4ff0-8e71-7ddc74cc5208">A Forgotten The Handmaid’s Tale Movie Filmed in Durham Is the Missing Link Between Classic Novel and Hulu Hit</a></td><td><a href="Article.html">Article</a></td><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a></td><td><a href="2026-08-16.html">2026-08-16</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-06-10.html#b-1">Zodiac Drain: Historic brick tunnels beneath Downtown Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-06-10.html">2026-06-10</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -708,9 +708,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Eno Fest&quot;,&quot;Margaret Nygard&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="eno-fest.html">Eno Fest</a>, <a href="margaret-nygard.html">Margaret Nygard</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Margaret Nygard&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="Festival.html">Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="margaret-nygard.html">Margaret Nygard</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -723,9 +723,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Eno Fest&quot;,&quot;Margaret Nygard&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="eno-fest.html">Eno Fest</a>, <a href="margaret-nygard.html">Margaret Nygard</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Eno Fest&quot;,&quot;Margaret Nygard&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="Festival.html">Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="eno-fest.html">Eno Fest</a>, <a href="margaret-nygard.html">Margaret Nygard</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -748,9 +748,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Eno Fest&quot;,&quot;Margaret Nygard&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="eno-fest.html">Eno Fest</a>, <a href="margaret-nygard.html">Margaret Nygard</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Eno Fest&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="Festival.html">Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="eno-fest.html">Eno Fest</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -763,9 +763,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;West Point on the Eno&quot;,&quot;Eno Fest&quot;,&quot;Margaret Nygard&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="west-point-on-the-eno.html">West Point on the Eno</a>, <a href="eno-fest.html">Eno Fest</a>, <a href="margaret-nygard.html">Margaret Nygard</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Eno Fest&quot;,&quot;Margaret Nygard&quot;,&quot;Eno River&quot;]"><td><a href="2026-07-31.html#b-0">NC Bicentennial FolkLife Festival</a></td><td><a href="Festival.html">Festival</a></td><td><a href="eno-fest.html">Eno Fest</a>, <a href="margaret-nygard.html">Margaret Nygard</a>, <a href="eno-river.html">Eno River</a></td><td><a href="2026-07-31.html">2026-07-31</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -778,9 +778,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;Gabriel Eng Goetz&quot;]"><td><a href="2026-07-30.html#b-0">Birchwood Park Public Art Project in Durham</a></td><td><a href="durham.html">Durham</a>, <a href="gabriel-eng-goetz.html">Gabriel Eng Goetz</a></td><td><a href="2026-07-30.html">2026-07-30</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-07-30.html#b-0">Birchwood Park Public Art Project in Durham</a></td><td><a href="WebPage.html">WebPage</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-07-30.html">2026-07-30</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -802,18 +802,18 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">10 entities</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;politics&quot;]"><td><a href="2026-11-05.html#3f1f5309-4111-4276-b6d1-0c41f4fbe8a6">NCLocal</a></td><td><a href="north-carolina.html">NC</a>, <a href="politics.html">politics</a></td><td><a href="2026-11-05.html">2026-11-05</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;politics&quot;]"><td><a href="2026-10-21.html#b-0">Center for NC Politics | Substack</a></td><td><a href="north-carolina.html">NC</a>, <a href="politics.html">politics</a></td><td><a href="2026-10-21.html">2026-10-21</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;Ponysaurus&quot;]"><td><a href="2026-10-02.html#b-0">Opening private schools in NC, Arkansas and West Virginia</a></td><td><a href="north-carolina.html">NC</a>, <a href="ponysaurus.html">Ponysaurus</a></td><td><a href="2026-10-02.html">2026-10-02</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham Pride Parade&quot;,&quot;NC&quot;]"><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td><a href="durham-pride-parade.html">Durham Pride Parade</a>, <a href="north-carolina.html">NC</a></td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;politics&quot;,&quot;NC&quot;]"><td><a href="2026-09-07.html#b-0">Legislative Response Team for Democracy Out Loud politics</a></td><td><a href="politics.html">politics</a>, <a href="north-carolina.html">NC</a></td><td><a href="2026-09-07.html">2026-09-07</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;politics&quot;]"><td><a href="2026-08-26.html#b-1">Glenwood Review</a></td><td><a href="north-carolina.html">NC</a>, <a href="politics.html">politics</a></td><td><a href="2026-08-26.html">2026-08-26</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Christina Koch&quot;,&quot;North Carolina&quot;,&quot;N.C. School of Science and Mathematics&quot;]"><td><a href="2026-08-08.html#b-0">Before She Took Historic Moon Photos, Christina Koch Honed Her Skills in N.C.</a></td><td><a href="christina-koch.html">Christina Koch</a>, <a href="north-carolina.html">North Carolina</a>, <a href="n-c-school-of-science-and-mathematics.html">N.C. School of Science and Mathematics</a></td><td><a href="2026-08-08.html">2026-08-08</a></td></tr>
-<tr data-type="Page" data-refs="[&quot;North Carolina&quot;]"><td><a href="christina-koch.html">Christina Koch</a></td><td><a href="north-carolina.html">North Carolina</a></td><td>2026-08-08</td></tr>
-<tr data-type="Page" data-refs="[&quot;North Carolina&quot;,&quot;GEO Group&quot;]"><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="north-carolina.html">North Carolina</a>, <a href="geo-group.html">GEO Group</a></td><td>2026-08-02</td></tr>
-<tr data-type="Page" data-refs="[&quot;North Carolina&quot;]"><td><a href="ncdot.html">NCDOT</a></td><td><a href="north-carolina.html">North Carolina</a></td><td>2026-07-25</td></tr>
+<tr data-type="Block" data-refs="[&quot;politics&quot;]"><td><a href="2026-11-05.html#3f1f5309-4111-4276-b6d1-0c41f4fbe8a6">NCLocal</a></td><td><a href="Newspaper.html">Newspaper</a></td><td><a href="politics.html">politics</a></td><td><a href="2026-11-05.html">2026-11-05</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;politics&quot;]"><td><a href="2026-10-21.html#b-0">Center for NC Politics | Substack</a></td><td><a href="Blog.html">Blog</a></td><td><a href="politics.html">politics</a></td><td><a href="2026-10-21.html">2026-10-21</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Ponysaurus&quot;]"><td><a href="2026-10-02.html#b-0">Opening private schools in NC, Arkansas and West Virginia</a></td><td><a href="Article.html">Article</a></td><td><a href="ponysaurus.html">Ponysaurus</a></td><td><a href="2026-10-02.html">2026-10-02</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Durham Pride Parade&quot;]"><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="durham-pride-parade.html">Durham Pride Parade</a></td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;politics&quot;]"><td><a href="2026-09-07.html#b-0">Legislative Response Team for Democracy Out Loud politics</a></td><td><a href="WebSite.html">WebSite</a></td><td><a href="politics.html">politics</a></td><td><a href="2026-09-07.html">2026-09-07</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;politics&quot;]"><td><a href="2026-08-26.html#b-1">Glenwood Review</a></td><td><a href="Blog.html">Blog</a></td><td><a href="politics.html">politics</a></td><td><a href="2026-08-26.html">2026-08-26</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Christina Koch&quot;,&quot;N.C. School of Science and Mathematics&quot;]"><td><a href="2026-08-08.html#b-0">Before She Took Historic Moon Photos, Christina Koch Honed Her Skills in N.C.</a></td><td><a href="Article.html">Article</a></td><td><a href="christina-koch.html">Christina Koch</a>, <a href="n-c-school-of-science-and-mathematics.html">N.C. School of Science and Mathematics</a></td><td><a href="2026-08-08.html">2026-08-08</a></td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="christina-koch.html">Christina Koch</a></td><td><a href="Person.html">Person</a></td><td></td><td>2026-08-08</td></tr>
+<tr data-type="Page" data-refs="[&quot;GEO Group&quot;]"><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="Prison.html">Prison</a></td><td><a href="geo-group.html">GEO Group</a></td><td>2026-08-02</td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="ncdot.html">NCDOT</a></td><td><a href="GovernmentOrganization.html">GovernmentOrganization</a></td><td></td><td>2026-07-25</td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -826,9 +826,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;NCDOT&quot;]"><td><a href="2026-07-24.html#b-0">Projects Near Me | ncdot.gov</a></td><td><a href="ncdot.html">NCDOT</a></td><td><a href="2026-07-24.html">2026-07-24</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-07-24.html#b-0">Projects Near Me | ncdot.gov</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-07-24.html">2026-07-24</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -868,9 +868,9 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Peter Klopfer&quot;]"><td><a href="2026-06-25.html#b-0">Peter Klopfer died</a></td><td><a href="peter-klopfer.html">Peter Klopfer</a></td><td><a href="2026-06-25.html">2026-06-25</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-06-25.html#b-0">Peter Klopfer died</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-06-25.html">2026-06-25</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -941,30 +941,30 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">22 entities</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;]"><td><a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a></td><td><a href="durham.html">Durham</a></td><td>2026-11-30</td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-10-28.html#b-0">Despite Development, Durham’s Tree Canopy Continues to Grow</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-10-28.html">2026-10-28</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-10-26.html#b-0">Better Outdoor Lights Durham: B O L D</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-10-26.html">2026-10-26</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-10-25.html#b-0">Homelessness Strategic Framework | Durham, NC</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-10-25.html">2026-10-25</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-09-19.html#b-0">High School Robotics Team 587, The HedgeHogs</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-09-19.html">2026-09-19</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-09-15.html#b-0">‘brain-eating’ amoeba infection kills teen in Durham</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-09-15.html">2026-09-15</a></td></tr>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;,&quot;John Adams Buchanan House&quot;]"><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a></td><td><a href="durham.html">Durham</a>, <a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></td><td>2026-09-14</td></tr>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;]"><td><a href="the-staircase.html">The Staircase</a></td><td><a href="durham.html">Durham</a></td><td>2026-09-14</td></tr>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;,&quot;Atomic Clock Brewing&quot;]"><td><a href="sugar-hill-records.html">Sugar Hill Records</a></td><td><a href="durham.html">Durham</a>, <a href="atomic-clock-brewing.html">Atomic Clock Brewing</a></td><td>2026-09-09</td></tr>
-<tr data-type="Block" data-refs="[&quot;Everything &amp; the Universe&quot;,&quot;Durham&quot;,&quot;The Durham Hotel&quot;]"><td><a href="2026-08-15.html#6a80e51a-7b1a-41d9-9633-8d4b28b25a81">Filmed in Durham, a New Movie About Cosmic Coincidences Has Flown Under the Radar</a></td><td><a href="everything-the-universe.html">Everything &amp; the Universe</a>, <a href="durham.html">Durham</a>, <a href="the-durham-hotel.html">The Durham Hotel</a></td><td><a href="2026-08-15.html">2026-08-15</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-08-01.html#b-0">Reclaimed Water in Durham</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-08-01.html">2026-08-01</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-08-01.html#b-3">How $4B Came Off Durham ’s Tax Rolls - and Blew a Hole in the City Budget</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-08-01.html">2026-08-01</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;Gabriel Eng Goetz&quot;]"><td><a href="2026-07-30.html#b-0">Birchwood Park Public Art Project in Durham</a></td><td><a href="durham.html">Durham</a>, <a href="gabriel-eng-goetz.html">Gabriel Eng Goetz</a></td><td><a href="2026-07-30.html">2026-07-30</a></td></tr>
-<tr data-type="Page" data-refs="[&quot;Durham&quot;]"><td><a href="gabriel-eng-goetz.html">Gabriel Eng Goetz</a></td><td><a href="durham.html">Durham</a></td><td>2026-07-30</td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-07-17.html#b-0">BeeReady | CPR for Kids - Training Through Youth Sports</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-07-17.html">2026-07-17</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-06-24.html#6a3beb30-60dc-425c-9504-aa8135f771c5">HeyWanna</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-06-24.html">2026-06-24</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-06-12.html#6a2c31d2-ac4c-4cfc-8ae7-cedbf9add88b">City of Durham Flickr account</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-06-12.html">2026-06-12</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-06-10.html#6a29ac50-76f2-4595-8f57-caa430f9a244">Durham Hidden Waterways</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-06-10.html">2026-06-10</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;American Tobacco Campus&quot;]"><td><a href="2026-06-10.html#b-1">Zodiac Drain: Historic brick tunnels beneath Downtown Durham</a></td><td><a href="durham.html">Durham</a>, <a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-06-10.html">2026-06-10</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-05-28.html#b-1">Durham Waste Wizard</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-05-28.html">2026-05-28</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-05-22.html#b-0">Durham water related data</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-05-22.html">2026-05-22</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;Museum of Durham History&quot;]"><td><a href="2026-05-15.html#b-1">Exhibit Opening – To Love and Live Free: The 1986 Mayoral Recall Fight and the Origins of Durham Pride</a></td><td><a href="durham.html">Durham</a>, <a href="museum-of-durham-history.html">Museum of Durham History</a></td><td><a href="2026-05-15.html">2026-05-15</a></td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a></td><td><a href="Organization.html">Organization</a></td><td></td><td>2026-11-30</td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-10-28.html#b-0">Despite Development, Durham’s Tree Canopy Continues to Grow</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-10-28.html">2026-10-28</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-10-26.html#b-0">Better Outdoor Lights Durham: B O L D</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-10-26.html">2026-10-26</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-10-25.html#b-0">Homelessness Strategic Framework | Durham, NC</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-10-25.html">2026-10-25</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-09-19.html#b-0">High School Robotics Team 587, The HedgeHogs</a></td><td><a href="Organization.html">Organization</a></td><td></td><td><a href="2026-09-19.html">2026-09-19</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-09-15.html#b-0">‘brain-eating’ amoeba infection kills teen in Durham</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-09-15.html">2026-09-15</a></td></tr>
+<tr data-type="Page" data-refs="[&quot;John Adams Buchanan House&quot;]"><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a></td><td><a href="Movie.html">Movie</a></td><td><a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></td><td>2026-09-14</td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="the-staircase.html">The Staircase</a></td><td><a href="TVSeries.html">TVSeries</a></td><td></td><td>2026-09-14</td></tr>
+<tr data-type="Page" data-refs="[&quot;Atomic Clock Brewing&quot;]"><td><a href="sugar-hill-records.html">Sugar Hill Records</a></td><td><a href="Store.html">Store</a></td><td><a href="atomic-clock-brewing.html">Atomic Clock Brewing</a></td><td>2026-09-09</td></tr>
+<tr data-type="Block" data-refs="[&quot;Everything &amp; the Universe&quot;,&quot;The Durham Hotel&quot;]"><td><a href="2026-08-15.html#6a80e51a-7b1a-41d9-9633-8d4b28b25a81">Filmed in Durham, a New Movie About Cosmic Coincidences Has Flown Under the Radar</a></td><td><a href="Article.html">Article</a></td><td><a href="everything-the-universe.html">Everything &amp; the Universe</a>, <a href="the-durham-hotel.html">The Durham Hotel</a></td><td><a href="2026-08-15.html">2026-08-15</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-08-01.html#b-0">Reclaimed Water in Durham</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-08-01.html">2026-08-01</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-08-01.html#b-3">How $4B Came Off Durham ’s Tax Rolls - and Blew a Hole in the City Budget</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-08-01.html">2026-08-01</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Gabriel Eng Goetz&quot;]"><td><a href="2026-07-30.html#b-0">Birchwood Park Public Art Project in Durham</a></td><td><a href="WebPage.html">WebPage</a></td><td><a href="gabriel-eng-goetz.html">Gabriel Eng Goetz</a></td><td><a href="2026-07-30.html">2026-07-30</a></td></tr>
+<tr data-type="Page" data-refs="[]"><td><a href="gabriel-eng-goetz.html">Gabriel Eng Goetz</a></td><td><a href="Person.html">Person</a></td><td></td><td>2026-07-30</td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-07-17.html#b-0">BeeReady | CPR for Kids - Training Through Youth Sports</a></td><td><a href="Organization.html">Organization</a></td><td></td><td><a href="2026-07-17.html">2026-07-17</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-06-24.html#6a3beb30-60dc-425c-9504-aa8135f771c5">HeyWanna</a></td><td><a href="SoftwareApplication.html">SoftwareApplication</a></td><td></td><td><a href="2026-06-24.html">2026-06-24</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-06-12.html#6a2c31d2-ac4c-4cfc-8ae7-cedbf9add88b">City of Durham Flickr account</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-06-12.html">2026-06-12</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-06-10.html#6a29ac50-76f2-4595-8f57-caa430f9a244">Durham Hidden Waterways</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-06-10.html">2026-06-10</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;American Tobacco Campus&quot;]"><td><a href="2026-06-10.html#b-1">Zodiac Drain: Historic brick tunnels beneath Downtown Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="american-tobacco-campus.html">American Tobacco Campus</a></td><td><a href="2026-06-10.html">2026-06-10</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-05-28.html#b-1">Durham Waste Wizard</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-05-28.html">2026-05-28</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-05-22.html#b-0">Durham water related data</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-05-22.html">2026-05-22</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Museum of Durham History&quot;]"><td><a href="2026-05-15.html#b-1">Exhibit Opening – To Love and Live Free: The 1986 Mayoral Recall Fight and the Origins of Durham Pride</a></td><td><a href="WebPage.html">WebPage</a></td><td><a href="museum-of-durham-history.html">Museum of Durham History</a></td><td><a href="2026-05-15.html">2026-05-15</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
@@ -1033,13 +1033,13 @@
 <h2>Linked References</h2>
 <p class="linked-refs-count">5 entities</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;politics&quot;]"><td><a href="2026-11-05.html#3f1f5309-4111-4276-b6d1-0c41f4fbe8a6">NCLocal</a></td><td><a href="north-carolina.html">NC</a>, <a href="politics.html">politics</a></td><td><a href="2026-11-05.html">2026-11-05</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;politics&quot;]"><td><a href="2026-10-21.html#b-0">Center for NC Politics | Substack</a></td><td><a href="north-carolina.html">NC</a>, <a href="politics.html">politics</a></td><td><a href="2026-10-21.html">2026-10-21</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;politics&quot;,&quot;NC&quot;]"><td><a href="2026-09-07.html#b-0">Legislative Response Team for Democracy Out Loud politics</a></td><td><a href="politics.html">politics</a>, <a href="north-carolina.html">NC</a></td><td><a href="2026-09-07.html">2026-09-07</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;NC&quot;,&quot;politics&quot;]"><td><a href="2026-08-26.html#b-1">Glenwood Review</a></td><td><a href="north-carolina.html">NC</a>, <a href="politics.html">politics</a></td><td><a href="2026-08-26.html">2026-08-26</a></td></tr>
-<tr data-type="Block" data-refs="[&quot;politics&quot;]"><td><a href="2026-05-12.html#b-0">Epic Furious politics</a></td><td><a href="politics.html">politics</a></td><td><a href="2026-05-12.html">2026-05-12</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-11-05.html#3f1f5309-4111-4276-b6d1-0c41f4fbe8a6">NCLocal</a></td><td><a href="Newspaper.html">Newspaper</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-11-05.html">2026-11-05</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-10-21.html#b-0">Center for NC Politics | Substack</a></td><td><a href="Blog.html">Blog</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-10-21.html">2026-10-21</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-09-07.html#b-0">Legislative Response Team for Democracy Out Loud politics</a></td><td><a href="WebSite.html">WebSite</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-09-07.html">2026-09-07</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-08-26.html#b-1">Glenwood Review</a></td><td><a href="Blog.html">Blog</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-08-26.html">2026-08-26</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-05-12.html#b-0">Epic Furious politics</a></td><td><a href="Egame.html">Egame</a></td><td></td><td><a href="2026-05-12.html">2026-05-12</a></td></tr>
 </tbody>
 </table></div>]]></content>
   </entry>
