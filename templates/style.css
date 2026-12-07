@@ -94,6 +94,76 @@ h1 .block-tags {
   text-decoration: none;
 }
 
+ul.blocks {
+  list-style: none;
+}
+
+ul.blocks > li {
+  position: relative;
+}
+
+/* Replaces the list marker. A block's bullet links to its permalink */
+.block-bullet {
+  position: absolute;
+  left: -1.25em;
+  top: 0.25em;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+}
+
+.block-bullet::before {
+  content: "";
+  position: absolute;
+  left: 0.32em;
+  top: 0.32em;
+  width: 0.36em;
+  height: 0.36em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+a.block-bullet:hover {
+  background: #e2e8f0;
+}
+
+/* A block permalink, e.g. from clicking a bullet, shows only its block, 20%
+   bigger, with the post's other blocks hidden. The post's title links back to
+   all of them */
+ul.blocks:has(li:target) > li:not(:target):not(:has(li:target)) {
+  display: none;
+}
+
+/* Blocks above the permalink's block only show the list leading to it.
+   font-size 0 hides their title's text, which isn't in an element */
+ul.blocks li:has(li:target) {
+  font-size: 0;
+}
+
+ul.blocks li:has(li:target) > :not(ul.blocks) {
+  display: none;
+}
+
+ul.blocks li:has(li:target) > ul.blocks {
+  padding-left: 0;
+}
+
+/* rem since blocks above it have font-size 0 */
+ul.blocks > li:target {
+  font-size: 1.2rem;
+}
+
+/* A post's title links to itself. It looks like a link on hover or when it
+   would show the blocks a permalink hid */
+.wrapper > h1 > a {
+  text-decoration: none;
+}
+
+.wrapper > h1 > a:hover,
+body:has(ul.blocks li:target) .wrapper > h1 > a {
+  text-decoration: underline;
+}
+
 ul.block-properties {
   list-style: none;
   margin: 0.25em 0 0.5em 0;

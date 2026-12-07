@@ -1,11 +1,6 @@
 <h1>
-  {% if post-link %}
-  <a href="{{post-link}}">
-  {% endif %}
-  {{title}}
-  {% if post-link %}
-  </a>
-  {% endif %}
+  {% comment %}Links to the post so a block permalink, which only shows its block, can get back to the whole post{% endcomment %}
+  <a href="{{file|replace:".md":".html"}}">{{title}}</a>
   {{logseq-tags|safe}}
 </h1>
 {{body | safe}}
