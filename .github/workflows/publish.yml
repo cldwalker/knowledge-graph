@@ -14,13 +14,20 @@ jobs:
       - name: Checkout 🛎️
         uses: actions/checkout@v7
 
+      # The site's templates live with logseq-publish-graph in bb-clis
+      - name: Checkout bb-clis templates
+        uses: actions/checkout@v7
+        with:
+          repository: cldwalker/bb-clis
+          path: bb-clis
+
       - name: Install babashka
         uses: DeLaGuardo/setup-clojure@13.7.0
         with:
           bb: 1.13.229
 
       - name: Build 🔧
-        run: bb quickblog render
+        run: bb quickblog render --templates-dir bb-clis/resources/logseq-publish-graph
 
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4
