@@ -8,8 +8,8 @@ Description: Full history at https://www.lgbtqcenterofdurham.org/pride-history/
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Durham Pride Parade&quot;,&quot;NC&quot;]"><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td><a href="durham-pride-parade.html">Durham Pride Parade</a>, <a href="north-carolina.html">NC</a></td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;NC&quot;]"><td><a href="2026-09-17.html#b-0">New historic marker: How a deadly attack spurred NC’s first Pride march in Durham</a></td><td><a href="Article.html">Article</a></td><td><a href="north-carolina.html">NC</a></td><td><a href="2026-09-17.html">2026-09-17</a></td></tr>
 </tbody>
 </table>

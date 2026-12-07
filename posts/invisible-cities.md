@@ -8,8 +8,8 @@ Description: Short Italian magical realistic book on 55 cities Marco Polo descri
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Block" data-refs="[&quot;Invisible Cities&quot;]"><td><a href="2026-10-08.html#b-0">Invisible Cities Atlas by Opus 5.5</a></td><td><a href="invisible-cities.html">Invisible Cities</a></td><td><a href="2026-10-08.html">2026-10-08</a></td></tr>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-10-08.html#b-0">Invisible Cities Atlas by Opus 5.5</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-10-08.html">2026-10-08</a></td></tr>
 </tbody>
 </table>

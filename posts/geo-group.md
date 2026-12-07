@@ -8,8 +8,8 @@ Description: One of the largest, private prison operators in the United States
 <h2>Linked References</h2>
 <p class="linked-refs-count">1 entity</p>
 <table class="sortable class-entities">
-<thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
+<thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
-<tr data-type="Page" data-refs="[&quot;North Carolina&quot;,&quot;GEO Group&quot;]"><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="north-carolina.html">North Carolina</a>, <a href="geo-group.html">GEO Group</a></td><td>2026-08-02</td></tr>
+<tr data-type="Page" data-refs="[&quot;North Carolina&quot;]"><td><a href="rivers-correctional-institute.html">Rivers Correctional Institute</a></td><td><a href="Prison.html">Prison</a></td><td><a href="north-carolina.html">North Carolina</a></td><td>2026-08-02</td></tr>
 </tbody>
 </table>
