@@ -7,10 +7,11 @@ Description: A WebSite is a set of related web pages and other items typically s
 
 <p class="breadcrumbs"><a href="Thing.html">Thing</a> &gt; <a href="CreativeWork.html">CreativeWork</a> &gt; WebSite</p>
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: A WebSite is a set of related web pages and other items typically served from a single web domain and accessible via URLs.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/WebSite">https://schema.org/WebSite</a></li></ul></div>
-<p class="class-count">13 entities</p>
+<p class="class-count">14 entities</p>
 <table class="sortable class-entities">
 <thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
+<tr data-type="Block" data-refs="[]"><td><a href="2026-12-08.html#b-0">Have I Been Pwned</a></td><td></td><td><a href="2026-12-08.html">2026-12-08</a></td></tr>
 <tr data-type="Block" data-refs="[&quot;Triangle&quot;]"><td><a href="2026-11-01.html#b-0">Triangle Price Book — What do home services actually cost in the NC Triangle?</a></td><td><a href="research-triangle.html">Triangle</a></td><td><a href="2026-11-01.html">2026-11-01</a></td></tr>
 <tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-10-26.html#b-0">Better Outdoor Lights Durham: B O L D</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-10-26.html">2026-10-26</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-10-22.html#b-0">Sway: Vote Together</a></td><td></td><td><a href="2026-10-22.html">2026-10-22</a></td></tr>

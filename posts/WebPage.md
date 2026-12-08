@@ -7,11 +7,12 @@ Description: A web page. Every web page is implicitly assumed to be declared to 
 
 <p class="breadcrumbs"><a href="Thing.html">Thing</a> &gt; <a href="CreativeWork.html">CreativeWork</a> &gt; WebPage</p>
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/description">description</a></span>: A web page. Every web page is implicitly assumed to be declared to be of type WebPage, so the various properties about that webpage, such as &lt;code&gt;breadcrumb&lt;/code&gt; may be used. We recommend explicit declaration if these properties are specified, but if they are found outside of an itemscope, they will be assumed to be about the page.</li><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://schema.org/WebPage">https://schema.org/WebPage</a></li></ul></div>
-<p class="class-count">14 entities</p>
+<p class="class-count">15 entities</p>
 <table class="sortable class-entities">
 <thead><tr><th>Name</th><th>References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
 <tr data-type="Block" data-refs="[&quot;Durham&quot;]"><td><a href="2026-10-25.html#b-0">Homelessness Strategic Framework | Durham, NC</a></td><td><a href="durham.html">Durham</a></td><td><a href="2026-10-25.html">2026-10-25</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Durham&quot;,&quot;Bike Durham&quot;]"><td><a href="2026-10-20.html#b-0">Where the Durham Sidewalk Ends</a></td><td><a href="durham.html">Durham</a>, <a href="bike-durham.html">Bike Durham</a></td><td><a href="2026-10-20.html">2026-10-20</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-09-19.html#b-3">Screen/Society | Cinematic Arts at Duke</a></td><td></td><td><a href="2026-09-19.html">2026-09-19</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-09-10.html#b-0">Show HN: What if the speed of light was 5 km/h</a></td><td></td><td><a href="2026-09-10.html">2026-09-10</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-09-02.html#b-1">Cosmic Gravity Vortex Demo</a></td><td></td><td><a href="2026-09-02.html">2026-09-02</a></td></tr>

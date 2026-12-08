@@ -5,14 +5,16 @@ Logseq-tags: <span class="block-tags"><a href="City.html">#City</a></span>
 
 <div class="page-properties"><ul class="block-properties"><li><span class="property-name"><a class="external" target="_blank" rel="noopener" href="https://schema.org/url">url</a></span>: <a class="external" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Durham,_North_Carolina">https://en.wikipedia.org/wiki/Durham,_North_Carolina</a></li></ul></div>
 <h2>Linked References</h2>
-<p class="linked-refs-count">22 entities</p>
+<p class="linked-refs-count">24 entities</p>
 <table class="sortable class-entities">
 <thead><tr><th>Name</th><th>Class</th><th title="This column shows all references except for the current page to minimize redundant info.">References</th><th data-order="desc">Date</th></tr></thead>
 <tbody>
+<tr data-type="Page" data-refs="[]"><td><a href="bike-durham.html">Bike Durham</a></td><td><a href="Organization.html">Organization</a></td><td></td><td>2026-12-07</td></tr>
 <tr data-type="Page" data-refs="[]"><td><a href="ellerbe-creek-watershed-association.html">Ellerbe Creek Watershed Association</a></td><td><a href="Organization.html">Organization</a></td><td></td><td>2026-11-30</td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-10-28.html#b-0">Despite Development, Durham’s Tree Canopy Continues to Grow</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-10-28.html">2026-10-28</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-10-26.html#b-0">Better Outdoor Lights Durham: B O L D</a></td><td><a href="WebSite.html">WebSite</a></td><td></td><td><a href="2026-10-26.html">2026-10-26</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-10-25.html#b-0">Homelessness Strategic Framework | Durham, NC</a></td><td><a href="WebPage.html">WebPage</a></td><td></td><td><a href="2026-10-25.html">2026-10-25</a></td></tr>
+<tr data-type="Block" data-refs="[&quot;Bike Durham&quot;]"><td><a href="2026-10-20.html#b-0">Where the Durham Sidewalk Ends</a></td><td><a href="WebPage.html">WebPage</a></td><td><a href="bike-durham.html">Bike Durham</a></td><td><a href="2026-10-20.html">2026-10-20</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-09-19.html#b-0">High School Robotics Team 587, The HedgeHogs</a></td><td><a href="Organization.html">Organization</a></td><td></td><td><a href="2026-09-19.html">2026-09-19</a></td></tr>
 <tr data-type="Block" data-refs="[]"><td><a href="2026-09-15.html#b-0">‘brain-eating’ amoeba infection kills teen in Durham</a></td><td><a href="Article.html">Article</a></td><td></td><td><a href="2026-09-15.html">2026-09-15</a></td></tr>
 <tr data-type="Page" data-refs="[&quot;John Adams Buchanan House&quot;]"><td><a href="the-handmaid-s-tale.html">The HandMaid&#39;s Tale</a></td><td><a href="Movie.html">Movie</a></td><td><a href="john-adams-buchanan-house.html">John Adams Buchanan House</a></td><td>2026-09-14</td></tr>
